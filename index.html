@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>REGRET_ERASER.EXE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="window" id="mainWindow">
+        <div class="title-bar">
+            <div class="title-bar-text">
+                <span>🖥️</span> REGRET_ERASER.EXE
+            </div>
+            <div class="window-controls">
+                <div class="win-btn" aria-label="Minimize">─</div>
+                <div class="win-btn" aria-label="Maximize">☐</div>
+                <div class="win-btn" aria-label="Close" id="closeBtn">✕</div>
+            </div>
+        </div>
+
+        <div class="window-content">
+            <div class="inset-panel">
+                <div class="story-text">
+                    If you have any regrets,<br>they will go away with a click of a button.
+                </div>
+            </div>
+
+            <button class="win98-button" id="glitchButton">
+                <span>✨</span> ERASE REGRET <span>✨</span>
+            </button>
+
+            <hr>
+            <div class="footer-note">
+                <span>📧</span> RegretEraser v1.0
+            </div>
+        </div>
+    </div>
+
+    <canvas id="glitchCanvas" class="glitch-canvas" width="400" height="400"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
